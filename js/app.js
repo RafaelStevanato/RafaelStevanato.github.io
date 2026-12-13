@@ -114,8 +114,8 @@ function applyLang(lang, { animate = false } = {}) {
   document.querySelectorAll("[data-i18n-aria]").forEach((el) => {
     el.setAttribute("aria-label", dict[el.dataset.i18nAria]);
   });
-  linkWpp.href = `https://wa.me/5514996782099?text=${encodeURIComponent(dict["contact.wpp.text"])}`;
-  linkMail.href = `mailto:rafaelstevanato@gmail.com?subject=${encodeURIComponent(dict["contact.mail.subject"])}`;
+  linkWpp.search = `?text=${encodeURIComponent(dict["contact.wpp.text"])}`;
+  linkMail.search = `?subject=${encodeURIComponent(dict["contact.mail.subject"])}`;
   langSwitch.checked = lang === "en";
   renderTimeline(lang);
   applyThemeLabel(lang);
