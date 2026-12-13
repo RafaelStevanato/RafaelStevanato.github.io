@@ -162,36 +162,6 @@ const TIMELINE = [
   },
   {
     lane: "work",
-    icon: "briefcase",
-    start: "2026-01",
-    end: null,
-    tags: {
-      pt: ["Python", "PostgreSQL", "React", "AWS"],
-      en: ["Python", "PostgreSQL", "React", "AWS"],
-    },
-    pt: {
-      title: "Desenvolvedor Full Stack",
-      org: "Kovir Software (projeto autoral)",
-      desc: "Desenvolvimento full stack no meu produto autoral. Alguns dos projetos:",
-      projects: [
-        "Kovir ERP: ERP online multiempresa com módulos financeiros.",
-        "Implantação e arquitetura de soluções na AWS.",
-        "Automações de processos usadas na gravação e produção dos meus vídeos.",
-      ],
-    },
-    en: {
-      title: "Full Stack Developer",
-      org: "Kovir Software (own product)",
-      desc: "Full stack development on my own product. Some of the projects:",
-      projects: [
-        "Kovir ERP: multi-company online ERP with financial modules.",
-        "AWS deployment and solution architecture.",
-        "Process automations used in recording and producing my videos.",
-      ],
-    },
-  },
-  {
-    lane: "work",
     icon: "play",
     start: "2026-06",
     end: null,
